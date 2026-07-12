@@ -1,0 +1,54 @@
+# Bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Runtime / generated
+config/grafana/data/
+*.log
+.python-version
+
+# Local reference trees (symlink or checkout — not part of this repo)
+/refs
+refs
+refs/
+/jeppson-python/
+
+# Large generated PDFs regenerated via API (keep sample docs/*.pdf tracked)
+docs/Industrial-Report-*.pdf
